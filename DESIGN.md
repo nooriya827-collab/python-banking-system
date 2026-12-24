@@ -3,24 +3,21 @@
 ## Class Diagram
 ```mermaid
 classDiagram
-    class Account {
-        -account_number
-        -holder_name
-        -balance
-        -transactions
+    class BankAccount {
+        +name
+        +account_number
+        +balance
+        +transactions
+        +__init__(name, account_number, balance)
+        +display_details()
         +deposit(amount)
         +withdraw(amount)
         +show_history()
     }
-    class Bank {
-        -accounts
-        +create_account(name)
-        +find_account(number)
-    }
-    Bank "1" --> "*" Account
 ```
 
 ## Design
-- **Account** stores account details, balance and transaction history.
-- **Bank** creates and finds accounts.
-- **Input validation** rejects invalid amounts and withdrawals above the balance.
+- **BankAccount** stores account details, balance and transaction history.
+- **get_amount()** repeats the prompt until a number is entered.
+- **Menu loop** creates one account and handles deposit, withdrawal, history and exit.
+- **Validation** rejects a negative initial balance, non-positive amounts and withdrawals above the balance.
