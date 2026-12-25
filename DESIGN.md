@@ -1,4 +1,4 @@
-# Design Documentation
+Design Documentation
 
 ## Class Diagram
 ```mermaid
