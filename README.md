@@ -1,4 +1,4 @@
-# Python Banking System
+Python Banking System
 
 A console-based Banking System in Python using OOP.
 
@@ -17,4 +17,4 @@ A console-based Banking System in Python using OOP.
 The class diagram and design notes are included in this repository.
 
 ## Author
-Nooriya Sumaiya
+Nooriya Sumaiya.S
